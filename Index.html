@@ -1,0 +1,97 @@
+
+
+```html
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seerosenblatt – Die schwimmende Megastadt</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#09232e;color:#efffff;line-height:1.6}
+header{text-align:center;padding:65px 20px;background:linear-gradient(145deg,#17616a,#09232e)}
+h1{font-size:clamp(42px,8vw,75px);margin:0;color:#d4fff5}
+header p{max-width:650px;margin:15px auto}
+main{max-width:900px;margin:auto;padding:20px}
+section{background:#123642;padding:22px;border-radius:17px;margin:20px 0}
+h2{color:#73e0d1}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:13px}
+.tile{background:#092832;padding:15px;border-radius:12px}
+button{background:#72ded2;color:#073039;border:0;border-radius:10px;padding:13px 17px;margin:5px;font-weight:bold;font-size:16px;cursor:pointer}
+button:hover{background:#b4fff3}
+#scene{background:#071d27;padding:20px;border-radius:12px;margin-top:15px;min-height:110px}
+small{color:#c1d9dc}
+footer{text-align:center;padding:25px;color:#c1d9dc}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Seerosenblatt</h1>
+<p>Eine fantastische schwimmende Megastadt mitten im offenen Ozean.</p>
+</header>
+
+<main>
+<section>
+<h2>Willkommen in Seerosenblatt</h2>
+<p>Seerosenblatt ist ein Konzept für ein kostenloses 3D-Erkundungsspiel. Eine riesige, zusammenhängende Plattform schwimmt mitten auf dem Meer. In der Ferne erheben sich grüne Wälder und schneebedeckte Berge.</p>
+<p>Die geplante Plattform ist 30 × 30 Kilometer groß und soll Platz für zwei Millionen Einwohner bieten.</p>
+</section>
+
+<section>
+<h2>Entdecke die Stadt</h2>
+<div class="grid">
+<div class="tile"><h3>🏙️ Innenstadt</h3><p>Vier gewaltige Wolkenkratzer, Geschäfte und belebte Plätze.</p></div>
+<div class="tile"><h3>🌺 Seerosen-Garten</h3><p>Palmenwald, Orchideenhaus, Wasserfälle und Schmetterlingshaus.</p></div>
+<div class="tile"><h3>🏡 Seerosen-Palais</h3><p>Moderne Villen mit Gärten, Terrassen und Pools.</p></div>
+<div class="tile"><h3>🌊 Unterwasserwelt</h3><p>Fische, Schildkröten, Korallen und Seegraswiesen.</p></div>
+<div class="tile"><h3>💦 Wasserpark</h3><p>Rutschen, Wellenbad, Strömungskanal und Wasserfälle.</p></div>
+<div class="tile"><h3>🚁 Abenteuer</h3><p>Später sollst du zu Fuß, im Helikopter oder mit dem Fallschirm erkunden können.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Die Bewohner</h2>
+<p>Die Bewohner haben eigene Namen, Berufe, Interessen, Wohnungen und Tagesabläufe. Auch Hunde, Vögel, Enten und Schmetterlinge gehören zur Stadt.</p>
+</section>
+
+<section id="prototyp">
+<h2>🌺 Prototyp starten</h2>
+<p>Wähle einen Ort und entdecke deine erste kleine Version von Seerosenblatt!</p>
+
+<button onclick="showPlace('innenstadt')">Innenstadt</button>
+<button onclick="showPlace('garten')">Seerosen-Garten</button>
+<button onclick="showPlace('wasserpark')">Wasserpark</button>
+<button onclick="showPlace('unterwasser')">Unterwasserwelt</button>
+<button onclick="showPlace('start')">Zurück</button>
+
+<div id="scene">Du stehst am Aussichtspunkt von Seerosenblatt. Wohin möchtest du gehen?</div>
+<p><small>Dies ist ein erster interaktiver Text-Prototyp und noch kein fertiges 3D-Spiel.</small></p>
+</section>
+
+<section>
+<h2>Ein Projekt in Entwicklung</h2>
+<p>Seerosenblatt soll Schritt für Schritt wachsen. Weitere Verbesserungen kommen noch!</p>
+</section>
+</main>
+
+<footer>Seerosenblatt – Eine schwimmende Stadt voller Möglichkeiten 🌊</footer>
+
+<script>
+function showPlace(place){
+const scenes={
+start:"Du stehst am Aussichtspunkt von Seerosenblatt. Wohin möchtest du gehen?",
+innenstadt:"🏙️ Du bist in der Innenstadt. Riesige Wolkenkratzer ragen über dir auf. Menschen gehen über den großen Platz.",
+garten:"🌺 Du bist im Seerosen-Garten. Zwischen Palmen hörst du einen Wasserfall. Schmetterlinge fliegen an dir vorbei.",
+wasserpark:"💦 Willkommen im Wasserpark! Vor dir glitzern die Becken. Bunte Rutschen führen ins türkisfarbene Wasser.",
+unterwasser:"🌊 Du tauchst in die Unterwasserwelt. Kleine Fische schwimmen an Korallen vorbei. Eine Schildkröte zieht ihre Kreise."
+};
+document.getElementById("scene").textContent=scenes[place];
+}
+</script>
+
+</body>
+</html>
+```
